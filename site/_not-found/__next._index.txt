@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[390,["674","static/chunks/674-693798524c2da1e4.js","177","static/chunks/app/layout-145e4c9d6abf9d88.js"],"Header"]
+3:I[7121,[],""]
+4:I[4581,[],""]
+5:I[942,["674","static/chunks/674-693798524c2da1e4.js","177","static/chunks/app/layout-145e4c9d6abf9d88.js"],"Footer"]
+:HL["/thuenhapho-public/_next/static/css/f00906343bfb7a8b.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/thuenhapho-public/_next/static/css/f00906343bfb7a8b.css","precedence":"next"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"className":"__variable_e3be4c","children":[["$","$L2",null,{}],["$","main",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}],["$","$L5",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"j_AVmEAnsOXfROGSbJBH2"}
